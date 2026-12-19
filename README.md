@@ -1,16 +1,67 @@
-## Hi there 👋
+# SOHIL
 
-<!--
-**soiluluil/soiluluil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Robotics · Artificial Intelligence · Software Engineering**
 
-Here are some ideas to get you started:
+Engineering intelligent systems at the intersection of physical machines and software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a 1st year B.Tech Mechanical Engineering undergraduate interested in building the next generation of intelligent, autonomous systems. My work and learning span mechanical design, software development, and AI—with a long-term focus on **Physical AI and robotics**.
+
+---
+
+## AREAS OF FOCUS
+
+| Domain | Interests |
+
+| **Robotics** | Robot design, autonomous systems, intelligent machines |
+| **Artificial Intelligence** | Machine learning, computer vision, Physical AI |
+| **Software Engineering** | Full-stack development, APIs, system architecture |
+| **Mechanical Engineering** | CAD, 3D modelling, simulation, design for robotics |
+
+## TECHNOLOGY
+
+**Programming**  
+C · C++ · Python
+
+**Software Development**  
+React · FastAPI · Git · Docker
+
+**Mechanical & Design**  
+SolidWorks · AutoCAD · CAD / 3D Modelling
+
+**Exploring**  
+ROS 2 · NVIDIA Isaac · Computer Vision · Robotics Simulation
+
+---
+
+## SELECTED PROJECTS
+
+### [Voice With Hope](https://github.com/soiluluil/voicewithhope)
+
+A community-focused digital platform built to support communication, participation, and access to information.
+
+`Full-Stack Development` · `AI Integration` · `Web Systems`
+
+### [SPHEREx Sky Detective](https://github.com/soiluluil/SPHEREx-Sky-Detective)
+
+An interactive project exploring astronomical observations and ways to make space data more accessible.
+
+`Space Technology` · `Data Visualisation` · `Interactive Software`
+
+---
+
+## CURRENT DIRECTION
+
+- Strengthening foundations in C++, Python, and software engineering.
+- Exploring robotics middleware, simulation, and autonomous systems.
+- Connecting mechanical design with AI-driven intelligence.
+- Building practical projects that combine hardware-oriented thinking and software.
+
+## ENGINEERING MINDSET
+
+I value clear thinking, well-designed systems, practical experimentation, and continuous learning.
+
+**The goal:** Build technology that connects intelligence in software with capability in the physical world.
+
+---
+
+[GitHub](https://github.com/soiluluil)
