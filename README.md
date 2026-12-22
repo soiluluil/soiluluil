@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://gh.crafter.run/soiluluil?theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://gh.crafter.run/soiluluil?theme=light" />
+  <img alt="Sohil's GitHub profile ASCII card" src="https://gh.crafter.run/soiluluil?theme=dark" width="100%" />
+</picture>
+
 # SOHIL
 
 **Robotics · Artificial Intelligence · Software Engineering**
