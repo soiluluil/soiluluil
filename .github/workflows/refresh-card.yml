@@ -1,0 +1,52 @@
+name: Refresh gh-ascii profile card
+
+on:
+  schedule:
+    # Daily at 06:17 UTC (11:47 AM IST)
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-gh-ascii-card
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Download latest dark and light cards
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --silent --show-error \
+            "https://gh.crafter.run/soiluluil?theme=dark" \
+            --output dark_mode.svg
+          curl --fail --location --silent --show-error \
+            "https://gh.crafter.run/soiluluil?theme=light" \
+            --output light_mode.svg
+          grep -q "<svg" dark_mode.svg
+          grep -q "<svg" light_mode.svg
+
+      - name: Commit only when the cards changed
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- dark_mode.svg light_mode.svg; then
+            echo "Profile cards are already up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dark_mode.svg light_mode.svg
+          git commit -m "chore: refresh gh-ascii profile cards"
+          git push
