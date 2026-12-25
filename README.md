@@ -4,33 +4,39 @@
   <img alt="Sohil's GitHub profile ASCII card" src="https://gh.crafter.run/soiluluil?theme=dark" width="100%" />
 </picture>
 
-Exploring the intersection of mechanical engineering, robotics, and AI.
+## RESEARCH & ENGINEERING INTERESTS
 
-## TECHNOLOGY
+Humanoid Robotics · Physical AI · Scientific Computing · Space Science · Intelligent Systems
 
-- **Programming:** C (learning) · Python (foundational) · JavaScript
+Exploring the intersection of mechanical engineering, computational science, robotics, and artificial intelligence, with an interest in research-oriented software and intelligent engineering systems.
+
+## TECHNICAL EXPERTISE
+
+- **Programming:** Python · C · JavaScript
 - **Engineering Design:** SolidWorks · AutoCAD · CAD
 - **Software Development:** React · FastAPI
 - **Developer Tools:** Git · GitHub · VS Code · Docker
 
-## PROGRAMS & AFFILIATIONS
+## RESEARCH & DEVELOPMENT
 
-**NVIDIA 6G Developer Program** — Accepted Participant  
-Exploring AI Aerial technologies, AI-native wireless communication, GPU-accelerated computing, and network digital twin simulation.
+### [SPHEREx Sky Detective](https://github.com/soiluluil/SPHEREx-Sky-Detective)
 
-**NSC Board** — Active Member
+*Independent Scientific Software Project*
 
-## CURRENT LEARNING
+An interactive astronomy research workbench for exploring NASA SPHEREx infrared sky observations, analysing FITS imagery, mapping celestial coordinates, and investigating astronomical sources.
 
-- Humanoid robotic structures, mechanisms, and mechanical design.
+## PROGRAM AFFILIATION
+
+**NVIDIA 6G Developer Program** — Accepted Participant
+
+Exploring NVIDIA Aerial technologies, AI-native wireless communication, GPU-accelerated computing, and network digital twin simulation.
+
+## CURRENT FOCUS
+
+- Mechanical structures, mechanisms, and design principles for humanoid robotics.
 - CAD-based modelling and motion-oriented engineering.
+- Scientific data exploration and computational methods.
 - Intelligent connectivity, digital twins, and Physical AI.
-
-## PROJECTS & EXPERIENCE
-
-[**SPHEREx Sky Detective**](https://github.com/soiluluil/SPHEREx-Sky-Detective)
-
-An independent astronomy data exploration platform for NASA's SPHEREx observations, featuring infrared FITS imagery, celestial-coordinate mapping, and astronomical source investigation.
 
 ## CONNECT
 
