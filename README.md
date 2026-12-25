@@ -12,10 +12,12 @@ Exploring the intersection of mechanical engineering, computational science, rob
 
 ## TECHNICAL EXPERTISE
 
-- **Programming:** Python · C · JavaScript
-- **Engineering Design:** SolidWorks · AutoCAD · CAD
-- **Software Development:** React · FastAPI
-- **Developer Tools:** Git · GitHub · VS Code · Docker
+- **Programming:** JavaScript · C/C++ (Learning) · Python (Foundational)
+- **Engineering Design:** Mechanical Engineering Fundamentals · SolidWorks · CAD · 3D Modelling
+- **Software Development:** React · FastAPI (Foundational) · Frontend Development
+- **Scientific Computing & Research:** FITS Data · WCS · Astronomical Data Visualisation · Scientific Data Exploration · Catalogue Integration ·     Data Provenance
+- **Development Tools:** Git · GitHub · VS Code · Docker · Cloudflare
+- **Project Practices:** Technical Documentation · Scientific Literature Review · Research Paper Analysis · Data Provenance Research · Workflow      Planning · Frontend–Backend Integration
 
 ## RESEARCH & DEVELOPMENT
 
@@ -33,13 +35,4 @@ An interactive astronomy research workbench for exploring NASA SPHEREx infrared 
 
 Exploring NVIDIA Aerial technologies, AI-native wireless communication, GPU-accelerated computing, and network digital twin simulation.
 
-## CURRENT FOCUS
-
-- Mechanical structures, mechanisms, and design principles for humanoid robotics.
-- CAD-based modelling and motion-oriented engineering.
-- Scientific data exploration and computational methods.
-- Intelligent connectivity, digital twins, and Physical AI.
-
-## CONNECT
-
-[Email](mailto:33102soil@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sohil-%E3%85%A4-74aa72437) · [GitHub](https://github.com/soiluluil) · [Portfolio](https://sohil-portfolio-three.vercel.app)
+##CONNECT · [Email](mailto:33102soil@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sohil-%E3%85%A4-74aa72437) · [GitHub](https://github.com/soiluluil) · [Portfolio](https://sohil-portfolio-three.vercel.app)
