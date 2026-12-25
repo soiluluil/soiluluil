@@ -4,47 +4,34 @@
   <img alt="Sohil's GitHub profile ASCII card" src="https://gh.crafter.run/soiluluil?theme=dark" width="100%" />
 </picture>
 
-# SOHIL
-
-**Mechanical Engineering Undergraduate · Robotics · Physical AI**
-
-I am a Mechanical Engineering undergraduate interested in intelligent physical systems. My work and learning connect mechanical design, software engineering and artificial intelligence, with a long-term focus on robotics and autonomous machines.
-
-## AREAS OF FOCUS
-
-- **Robotics:** Humanoid robotics, mechanisms and autonomous systems
-- **Physical AI & AI:** Machine perception, computer vision and intelligent systems
-- **Mechanical Design:** CAD, 3D modelling and robotic structures
-- **Software Engineering:** Programming, APIs and system architecture
+Exploring the intersection of mechanical engineering, robotics, and AI.
 
 ## TECHNOLOGY
 
-| Area | Tools and Technologies |
-| --- | --- |
-| Programming | C · C++ · Python |
-| Software | React · FastAPI · REST APIs |
-| Engineering Design | SolidWorks · AutoCAD · CAD |
-| Development | Git · GitHub · Docker · VS Code |
-| Robotics & AI | ROS 2 · NVIDIA Isaac · Computer Vision |
+- **Programming:** C (learning) · Python (foundational) · JavaScript
+- **Engineering Design:** SolidWorks · AutoCAD · CAD
+- **Software Development:** React · FastAPI
+- **Developer Tools:** Git · GitHub · VS Code · Docker
 
-## PROJECTS
+## PROGRAMS & AFFILIATIONS
 
-### [SPHEREx Sky Detective](https://github.com/soiluluil/SPHEREx-Sky-Detective)
+**NVIDIA 6G Developer Program** — Accepted Participant  
+Exploring AI Aerial technologies, AI-native wireless communication, GPU-accelerated computing, and network digital twin simulation.
 
-An interactive astronomy research workbench for exploring NASA's SPHEREx infrared sky observations. It brings together FITS image visualisation, celestial coordinate mapping and astronomical source investigation to make scientific data easier to explore.
+**NSC Board** — Active Member
 
-`Python` · `FITS` · `Astronomy Data` · `Scientific Visualisation`
+## CURRENT LEARNING
 
-## CURRENT DIRECTION
+- Humanoid robotic structures, mechanisms, and mechanical design.
+- CAD-based modelling and motion-oriented engineering.
+- Intelligent connectivity, digital twins, and Physical AI.
 
-- Strengthening foundations in C++, Python and software engineering.
-- Exploring ROS 2, robotics simulation and NVIDIA Isaac.
-- Developing knowledge of robotic mechanisms, computer vision and autonomous systems.
+## PROJECTS & EXPERIENCE
 
-## LONG-TERM GOAL
+[**SPHEREx Sky Detective**](https://github.com/soiluluil/SPHEREx-Sky-Detective)
 
-To contribute to humanoid robotics and Physical AI, particularly the design of robotic structures and the integration of intelligent software with physical machines.
+An independent astronomy data exploration platform for NASA's SPHEREx observations, featuring infrared FITS imagery, celestial-coordinate mapping, and astronomical source investigation.
 
 ## CONNECT
 
-[LinkedIn](https://www.linkedin.com/in/sohil-%E3%85%A4-74aa72437) · [GitHub](https://github.com/soiluluil)
+[Email](mailto:33102soil@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sohil-%E3%85%A4-74aa72437) · [GitHub](https://github.com/soiluluil) · [Portfolio](https://sohil-portfolio-three.vercel.app)
