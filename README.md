@@ -25,6 +25,8 @@ Exploring the intersection of mechanical engineering, computational science, rob
 
 An interactive astronomy research workbench for exploring NASA SPHEREx infrared sky observations, analysing FITS imagery, mapping celestial coordinates, and investigating astronomical sources.
 
+#Astronomy · #SpaceScience · #InfraredAstronomy · #Astrophysics · #FITSData · #ScientificComputing
+
 ## PROGRAM AFFILIATION
 
 **NVIDIA 6G Developer Program** — Accepted Participant
