@@ -17,8 +17,7 @@ Exploring the intersection of mechanical engineering, computational science, rob
 - **Software Development:** React · FastAPI (Foundational) · Frontend Development
 - **Scientific Data Exploration:** FITS Data · Astronomical Data Visualisation · Data Provenance
 - **Development Tools:** Git · GitHub · VS Code · Docker · Cloudflare
-- **Project Practices:** Technical Documentation · Scientific Literature Review · Research Paper Analysis · Data Provenance Research · Workflow      Planning · Frontend–Backend Integration
-
+- **Project Practices:** Technical Documentation · Scientific Literature Review · Workflow Planning · Frontend–Backend Integration
 ## RESEARCH & DEVELOPMENT
 
 ### [SPHEREx Sky Detective](https://github.com/soiluluil/SPHEREx-Sky-Detective)
@@ -27,13 +26,13 @@ Exploring the intersection of mechanical engineering, computational science, rob
 
 An interactive astronomy research workbench for exploring NASA SPHEREx infrared sky observations, analysing FITS imagery, mapping celestial coordinates, and investigating astronomical sources.
 
-#Astronomy · #SpaceScience · #InfraredAstronomy · #Astrophysics · #FITSData · #ScientificComputing
+#InfraredAstronomy · #Astrophysics · #FITSData · #ScientificComputing
 
 ## PROGRAM AFFILIATION
 
 **NVIDIA 6G Developer Program** — Accepted Participant
 
-Exploring NVIDIA Aerial technologies, AI-native wireless communication, GPU-accelerated computing, and network digital twin simulation.
+Exploring AI-native 6G communication, NVIDIA Aerial technologies, GPU-accelerated network simulation, and digital twin architectures.
 
 ## CONNECT
 
