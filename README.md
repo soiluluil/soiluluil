@@ -35,4 +35,6 @@ An interactive astronomy research workbench for exploring NASA SPHEREx infrared 
 
 Exploring NVIDIA Aerial technologies, AI-native wireless communication, GPU-accelerated computing, and network digital twin simulation.
 
-## CONNECT · [Email](mailto:33102soil@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sohil-%E3%85%A4-74aa72437) · [GitHub](https://github.com/soiluluil) · [Portfolio](https://sohil-portfolio-three.vercel.app)
+## CONNECT
+
+<sub>[Email](mailto:33102soil@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sohil-%E3%85%A4-74aa72437) · [GitHub](https://github.com/soiluluil) · [Portfolio](https://sohil-portfolio-three.vercel.app)</sub>
