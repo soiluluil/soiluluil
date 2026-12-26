@@ -10,7 +10,7 @@ Humanoid Robotics · Physical AI · Scientific Computing · Space Science · Int
 
 Exploring the intersection of mechanical engineering, computational science, robotics, and artificial intelligence, with an interest in research-oriented software and intelligent engineering systems.
 
-## TECHNICAL EXPERTISE
+## TECHNICAL CAPABILITIES (IN PROGRESS)
 
 - **Programming:** JavaScript · C/C++ (Learning) · Python (Foundational)
 - **Engineering Design:** Mechanical Engineering Fundamentals · SolidWorks · CAD · 3D Modelling
